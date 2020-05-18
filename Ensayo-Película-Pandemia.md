@@ -1,0 +1,7 @@
+## Opinión sobre película _Pandemia_ y aporte de lo que se puede hacer de acuerdo a mi trabajo de titulación.
+***
+La pandemia es una película que trata sobre un virus muy agresivo que provoca en los humanos un efecto terrible tipo zombis, la forma de contagio es mediante el contacto con superficies donde se encuentre el virus y el aire, durante toda la película se descubre como el nivel de contagio es muy fuerte, debido a que al ser por contacto es más rápido y agresivo
+dicho virus, se ve que todo se origina por un descuido por parte del cocinero que a su vez tenía un cerdo que portaba el virus, aunque en el estado actual en el que nos encontramos no es tan agresivo el covid-19, su propagación si es muy rápida, y afecta a nivel mundial. Como parte del área de informática y tecnología creo que es muy importante en estos tiempos esta área, ya que sin ella abría un problema de información y relación social muy grande. Específicamente
+mi trabajo de titulación al tratar de realidad virtual, y ser esta una tecnología emergente que en su núcleo y múltiples ventajas que tiene, es el poder transportarte de manera inmersiva a mundo reales o irreales y poder estar con otras personas, sin necesidad de estar físicamente cerca con los demás, y al ser esta uno de los factores más importantes para prevenir este virus, según mi opinión, es una de las opciones más importantes y a tener en consideración, para el
+manejo de información, socialmente, incluso educativamente, ya que sería en todo el término de la palabras, una educación virtual.
+***
